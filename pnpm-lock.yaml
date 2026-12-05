@@ -10,22 +10,22 @@ importers:
     devDependencies:
       '@nx/jest':
         specifier: 22.7.12
-        version: 22.7.12(@babel/traverse@7.28.6)(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@26.6.6)(babel-plugin-macros@3.1.0)(nx@22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.22(@swc/helpers@0.5.24)))(typescript@5.6.3)
+        version: 22.7.12(@babel/traverse@7.28.6)(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.30(@swc/helpers@0.5.24))(@types/node@26.6.6)(babel-plugin-macros@3.1.0)(nx@22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.30(@swc/helpers@0.5.24)))(typescript@5.6.3)
       '@nx/js':
         specifier: 22.7.12
-        version: 22.7.12(@babel/traverse@7.28.6)(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.22(@swc/helpers@0.5.24)))
+        version: 22.7.12(@babel/traverse@7.28.6)(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.30(@swc/helpers@0.5.24))(nx@22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.30(@swc/helpers@0.5.24)))
       '@nx/vite':
         specifier: 22.7.12
-        version: 22.7.12(@babel/traverse@7.28.6)(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.22(@swc/helpers@0.5.24)))(typescript@5.6.3)(vite@8.1.6(@types/node@26.6.6)(esbuild@0.27.3)(jiti@2.4.2)(yaml@2.9.0))(vitest@5.1.2)
+        version: 22.7.12(@babel/traverse@7.28.6)(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.30(@swc/helpers@0.5.24))(nx@22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.30(@swc/helpers@0.5.24)))(typescript@5.6.3)(vite@8.1.6(@types/node@26.6.6)(esbuild@0.27.3)(jiti@2.4.2)(yaml@2.9.0))(vitest@5.1.2)
       '@nx/web':
         specifier: 22.7.12
-        version: 22.7.12(69c49f9e58fa7d510eb7c9f3e43c3438)
+        version: 22.7.12(20bef5443a1a3a689b2ac603bb9fd6e0)
       '@swc-node/register':
         specifier: 1.12.1
-        version: 1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3)
+        version: 1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3)
       '@swc/core':
-        specifier: 1.16.22
-        version: 1.16.22(@swc/helpers@0.5.24)
+        specifier: 1.16.30
+        version: 1.16.30(@swc/helpers@0.5.24)
       '@swc/helpers':
         specifier: 0.5.24
         version: 0.5.24
@@ -43,7 +43,7 @@ importers:
         version: 2.4.2
       nx:
         specifier: 22.7.12
-        version: 22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.22(@swc/helpers@0.5.24))
+        version: 22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.30(@swc/helpers@0.5.24))
       prettier:
         specifier: 3.3.3
         version: 3.3.3
@@ -1780,86 +1780,86 @@ packages:
   '@swc-node/sourcemap-support@0.6.1':
     resolution: {integrity: sha512-ovltDVH5QpdHXZkW138vG4+dgcNsxfwxHVoV6BtmTbz2KKl1A8ZSlbdtxzzfNjCjbpayda8Us9eMtcHobm38dA==}
 
-  '@swc/core-darwin-arm64@1.16.22':
-    resolution: {integrity: sha512-PddkOjOK3MK01AVOvqG309iAJ0hn5vK37ug9g5Zt5e2aWF3IhVLdDLjMePXts1zi8yc4ild2h9FYCkVYb5+Qcw==}
+  '@swc/core-darwin-arm64@1.16.30':
+    resolution: {integrity: sha512-u9w+L5XQmCgMBVikisnfVM71+zg6+mrAJDTHNwYjJ51PWB6nrEkrluWBC9bRBAagk4FMvd7BKHpQYwyKS52pcQ==}
     engines: {node: '>=10'}
     cpu: [arm64]
     os: [darwin]
 
-  '@swc/core-darwin-x64@1.16.22':
-    resolution: {integrity: sha512-Zzia5cuIQFLTfZyf5mC1JvRMPW1VlxbvkZ0qNESoD4okE6T6Us2ZNVZ5XMVELqkYNw9eL2GeuMJgDIHBdYo7Gg==}
+  '@swc/core-darwin-x64@1.16.30':
+    resolution: {integrity: sha512-FPBjZVaDLi+wq9fmUpk1NyHjbzW2w/bNGzU/rkzwinHVWZpBIcJV131N6QLxf9Nu64zuBMxgmc13CCUWCT2K+w==}
     engines: {node: '>=10'}
     cpu: [x64]
     os: [darwin]
 
-  '@swc/core-linux-arm-gnueabihf@1.16.22':
-    resolution: {integrity: sha512-GI6VICiuYc7mb61XenLtiEGoOXTXDdUda8w0bu29Mh3Z6rhuTkAiBAdDFpdww2QNV0iACY5ylUSL127I6Nx8yQ==}
+  '@swc/core-linux-arm-gnueabihf@1.16.30':
+    resolution: {integrity: sha512-1duWjcCShS05QJW5wr1Ip9QShlybwY5elmOXhMtiwIWduZWEibkwsnYclsQfPB/DbxflnIYacDyGzP3EBCUW0w==}
     engines: {node: '>=10'}
     cpu: [arm]
     os: [linux]
 
-  '@swc/core-linux-arm64-gnu@1.16.22':
-    resolution: {integrity: sha512-Ic+qrMmV78QdlG9irJuc/37xSqY7+5ZFhg4kaYbF82UQkaEfWgqGSUbU75Y4To21eaBB07c05kbXmTWTrvPURA==}
+  '@swc/core-linux-arm64-gnu@1.16.30':
+    resolution: {integrity: sha512-qbRovbEs4wkbU7oVe+tZau9g+Ni5Ib/N5RfnsudzPTRpsCWhR+Okk04H9snXNskZZ3cowEHncCXffX05xPeJUg==}
     engines: {node: '>=10'}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@swc/core-linux-arm64-musl@1.16.22':
-    resolution: {integrity: sha512-ophleEwlj0SqkzYPDJ7xMPK0+MnWfc4+u9GzDYLLFG1TkIJuwj0rHNWto4MmKo00TylHFwGx9+5bLs/+YZ00IQ==}
+  '@swc/core-linux-arm64-musl@1.16.30':
+    resolution: {integrity: sha512-Tt61XV8Pls+P1j7B/isKJGh7JD3zd9/Nugzfc77bdM9in2otEj+aT40fyTEWWgAyuj9ag2ZqjigQF/SkXTLIvg==}
     engines: {node: '>=10'}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@swc/core-linux-ppc64-gnu@1.16.22':
-    resolution: {integrity: sha512-/4kR7SafFsVqY8N4HSepTs4Ni9YA0OY6n/SVBk/V15PhDiw97stG9SVqvgc8EzC+3XOe4pTmwlvFLWzNYfuNWg==}
+  '@swc/core-linux-ppc64-gnu@1.16.30':
+    resolution: {integrity: sha512-7jR8lvFbDkf/nFTq3EVX27l5eKsAxT3QrHXnBzTrgE8k9dYsaU15JN7Yd9gKT36WWKbk++gCu/hovMEiIKS8Qw==}
     engines: {node: '>=10'}
     cpu: [ppc64]
     os: [linux]
     libc: [glibc]
 
-  '@swc/core-linux-s390x-gnu@1.16.22':
-    resolution: {integrity: sha512-b3GQqKmHBHUFQby1sh/QLtNQMMXTSBUhnmXcJ5qSrWbkYnhljIW3Y+30eMrrxCfy7HXLLDug1sjlhJDhf3tPhA==}
+  '@swc/core-linux-s390x-gnu@1.16.30':
+    resolution: {integrity: sha512-YtKLDkdYw/01PY30foTwgANGUMb7uZ96gfssYP7jk803OvILSPMmOnfd/J7Zyvm47nCYycD74JpSfb2kyf6Fdg==}
     engines: {node: '>=10'}
     cpu: [s390x]
     os: [linux]
     libc: [glibc]
 
-  '@swc/core-linux-x64-gnu@1.16.22':
-    resolution: {integrity: sha512-u9hdfNEI3oI/dTRJ+In8G32EgfFpZDvMoI5elIERl6/XfaIzE9gpv4WomhKblAXA1+EYyLfDCS1EFFKQlBXTQQ==}
+  '@swc/core-linux-x64-gnu@1.16.30':
+    resolution: {integrity: sha512-em6FZ5Zt2F5lyVwIeM5gsKUwrHKjI4WLPxN++vvm1oUPSIlx4KkWGM2gGatZdCprwbaA+9X1IXmaNGWQLvEN8w==}
     engines: {node: '>=10'}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@swc/core-linux-x64-musl@1.16.22':
-    resolution: {integrity: sha512-C3YVRL717kKSSU8n6HaC7sesFSGnHjRuHN3609Wl4epPYVDDutzD6aj7CMcx9cg3WWJ/oE8woDZ8qrCfzmxvnw==}
+  '@swc/core-linux-x64-musl@1.16.30':
+    resolution: {integrity: sha512-TopnS22TuWA9X4Rs6NXpKaBt+AfZMeKX9ii4cd8LQ2rpnQyvZBIgCyUAvcwlfzWNF5L3+Dv+3BtaEIw6X2sNYw==}
     engines: {node: '>=10'}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@swc/core-win32-arm64-msvc@1.16.22':
-    resolution: {integrity: sha512-+MpNuE45LMFo+6RF8vMUqZPmaOfRQIuzCUHJ+jSXwEhiR5KHeZiQ9MaJglZRDeMuML67voCiFLrxqYTqGCbcCQ==}
+  '@swc/core-win32-arm64-msvc@1.16.30':
+    resolution: {integrity: sha512-7SHSpbsPmAbUeO/8RMraFbCM1BJgX/WflMLvGx4g/j+dpQ+1HJ0HDzsqdA/lGpfPBZ5mUGXe3VIyGjaYC2UVDQ==}
     engines: {node: '>=10'}
     cpu: [arm64]
     os: [win32]
 
-  '@swc/core-win32-ia32-msvc@1.16.22':
-    resolution: {integrity: sha512-z1p/CMDSRqvsE5Gs7axHVl6p+2zjoQTYuGcZ/q+3PMjAxx2bo/+lkpG9ot+725e6lj9os3WwYQrncmOWKVDrEQ==}
+  '@swc/core-win32-ia32-msvc@1.16.30':
+    resolution: {integrity: sha512-NdkAcPlD109myl4rgDfNLRVWzZlTEsn7lkfDzUMj4KcsaDh8G3txbHe2SsVvlpX1gFv6uHXIgHvJLeVYtSo0dQ==}
     engines: {node: '>=10'}
     cpu: [ia32]
     os: [win32]
 
-  '@swc/core-win32-x64-msvc@1.16.22':
-    resolution: {integrity: sha512-IyBPJn/SpXsh7i5ZLfQUPJ+R+fuELPI7Sz51igmYMTv2wdnDn/tqnIlAUwQe6AgnclbuJdbOb6crUbyN/zwMzw==}
+  '@swc/core-win32-x64-msvc@1.16.30':
+    resolution: {integrity: sha512-8eS+HpCRjcTIGCwSWjqrJ6o75thdfJ9NLfIsZT87cg7Tp0tiDYbbBvsM6r2Plv48h5I/QmfGg1Gin2AMoIUa5w==}
     engines: {node: '>=10'}
     cpu: [x64]
     os: [win32]
 
-  '@swc/core@1.16.22':
-    resolution: {integrity: sha512-kFqhtSmmNSZqJXIK0l9rF+oNg2efaZoeNbN/4qwbNTWfMRKApc6n7rKx827bw8K+4kmu7iH0LZ144QJTQzulHw==}
+  '@swc/core@1.16.30':
+    resolution: {integrity: sha512-yUp6DH1NHGH0TTGuIzygO4LF9Vfmz3rDx/o0gbhVNHS/RWnBVtyp8rDBojWGpEZLqxw6VJKuhjc6IgIfa3Q8gQ==}
     engines: {node: '>=10'}
     peerDependencies:
       '@swc/helpers': '>=0.5.17'
@@ -5619,23 +5619,23 @@ snapshots:
       '@node-rs/xxhash-win32-ia32-msvc': 1.7.8
       '@node-rs/xxhash-win32-x64-msvc': 1.7.8
 
-  '@nx/devkit@22.7.12(nx@22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.22(@swc/helpers@0.5.24)))':
+  '@nx/devkit@22.7.12(nx@22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.30(@swc/helpers@0.5.24)))':
     dependencies:
       '@zkochan/js-yaml': 0.0.7
       ejs: 5.0.1
       enquirer: 2.3.6
       minimatch: 10.2.5
-      nx: 22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.22(@swc/helpers@0.5.24))
+      nx: 22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.30(@swc/helpers@0.5.24))
       semver: 7.7.4
       tslib: 2.8.1
       yargs-parser: 21.1.1
 
-  '@nx/jest@22.7.12(@babel/traverse@7.28.6)(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@26.6.6)(babel-plugin-macros@3.1.0)(nx@22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.22(@swc/helpers@0.5.24)))(typescript@5.6.3)':
+  '@nx/jest@22.7.12(@babel/traverse@7.28.6)(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.30(@swc/helpers@0.5.24))(@types/node@26.6.6)(babel-plugin-macros@3.1.0)(nx@22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.30(@swc/helpers@0.5.24)))(typescript@5.6.3)':
     dependencies:
       '@jest/reporters': 30.2.0
       '@jest/test-result': 30.2.0
-      '@nx/devkit': 22.7.12(nx@22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.22(@swc/helpers@0.5.24)))
-      '@nx/js': 22.7.12(@babel/traverse@7.28.6)(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.22(@swc/helpers@0.5.24)))
+      '@nx/devkit': 22.7.12(nx@22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.30(@swc/helpers@0.5.24)))
+      '@nx/js': 22.7.12(@babel/traverse@7.28.6)(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.30(@swc/helpers@0.5.24))(nx@22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.30(@swc/helpers@0.5.24)))
       '@phenomnomnominal/tsquery': 6.2.0(typescript@5.6.3)
       identity-obj-proxy: 3.0.0
       jest-config: 30.2.0(@types/node@26.6.6)(babel-plugin-macros@3.1.0)
@@ -5661,7 +5661,7 @@ snapshots:
       - typescript
       - verdaccio
 
-  '@nx/js@22.7.12(@babel/traverse@7.28.6)(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.22(@swc/helpers@0.5.24)))':
+  '@nx/js@22.7.12(@babel/traverse@7.28.6)(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.30(@swc/helpers@0.5.24))(nx@22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.30(@swc/helpers@0.5.24)))':
     dependencies:
       '@babel/core': 7.28.6
       '@babel/plugin-proposal-decorators': 7.28.6(@babel/core@7.28.6)
@@ -5670,8 +5670,8 @@ snapshots:
       '@babel/preset-env': 7.28.6(@babel/core@7.28.6)
       '@babel/preset-typescript': 7.28.5(@babel/core@7.28.6)
       '@babel/runtime': 7.28.6
-      '@nx/devkit': 22.7.12(nx@22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.22(@swc/helpers@0.5.24)))
-      '@nx/workspace': 22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.22(@swc/helpers@0.5.24))
+      '@nx/devkit': 22.7.12(nx@22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.30(@swc/helpers@0.5.24)))
+      '@nx/workspace': 22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.30(@swc/helpers@0.5.24))
       '@zkochan/js-yaml': 0.0.7
       babel-plugin-const-enum: 1.2.0(@babel/core@7.28.6)
       babel-plugin-macros: 3.1.0
@@ -5726,11 +5726,11 @@ snapshots:
   '@nx/nx-win32-x64-msvc@22.7.12':
     optional: true
 
-  '@nx/vite@22.7.12(@babel/traverse@7.28.6)(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.22(@swc/helpers@0.5.24)))(typescript@5.6.3)(vite@8.1.6(@types/node@26.6.6)(esbuild@0.27.3)(jiti@2.4.2)(yaml@2.9.0))(vitest@5.1.2)':
+  '@nx/vite@22.7.12(@babel/traverse@7.28.6)(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.30(@swc/helpers@0.5.24))(nx@22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.30(@swc/helpers@0.5.24)))(typescript@5.6.3)(vite@8.1.6(@types/node@26.6.6)(esbuild@0.27.3)(jiti@2.4.2)(yaml@2.9.0))(vitest@5.1.2)':
     dependencies:
-      '@nx/devkit': 22.7.12(nx@22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.22(@swc/helpers@0.5.24)))
-      '@nx/js': 22.7.12(@babel/traverse@7.28.6)(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.22(@swc/helpers@0.5.24)))
-      '@nx/vitest': 22.7.12(@babel/traverse@7.28.6)(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.22(@swc/helpers@0.5.24)))(typescript@5.6.3)(vite@8.1.6(@types/node@26.6.6)(esbuild@0.27.3)(jiti@2.4.2)(yaml@2.9.0))(vitest@5.1.2)
+      '@nx/devkit': 22.7.12(nx@22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.30(@swc/helpers@0.5.24)))
+      '@nx/js': 22.7.12(@babel/traverse@7.28.6)(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.30(@swc/helpers@0.5.24))(nx@22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.30(@swc/helpers@0.5.24)))
+      '@nx/vitest': 22.7.12(@babel/traverse@7.28.6)(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.30(@swc/helpers@0.5.24))(nx@22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.30(@swc/helpers@0.5.24)))(typescript@5.6.3)(vite@8.1.6(@types/node@26.6.6)(esbuild@0.27.3)(jiti@2.4.2)(yaml@2.9.0))(vitest@5.1.2)
       '@phenomnomnominal/tsquery': 6.2.0(typescript@5.6.3)
       ajv: 8.17.1
       enquirer: 2.3.6
@@ -5750,10 +5750,10 @@ snapshots:
       - typescript
       - verdaccio
 
-  '@nx/vitest@22.7.12(@babel/traverse@7.28.6)(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.22(@swc/helpers@0.5.24)))(typescript@5.6.3)(vite@8.1.6(@types/node@26.6.6)(esbuild@0.27.3)(jiti@2.4.2)(yaml@2.9.0))(vitest@5.1.2)':
+  '@nx/vitest@22.7.12(@babel/traverse@7.28.6)(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.30(@swc/helpers@0.5.24))(nx@22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.30(@swc/helpers@0.5.24)))(typescript@5.6.3)(vite@8.1.6(@types/node@26.6.6)(esbuild@0.27.3)(jiti@2.4.2)(yaml@2.9.0))(vitest@5.1.2)':
     dependencies:
-      '@nx/devkit': 22.7.12(nx@22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.22(@swc/helpers@0.5.24)))
-      '@nx/js': 22.7.12(@babel/traverse@7.28.6)(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.22(@swc/helpers@0.5.24)))
+      '@nx/devkit': 22.7.12(nx@22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.30(@swc/helpers@0.5.24)))
+      '@nx/js': 22.7.12(@babel/traverse@7.28.6)(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.30(@swc/helpers@0.5.24))(nx@22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.30(@swc/helpers@0.5.24)))
       '@phenomnomnominal/tsquery': 6.2.0(typescript@5.6.3)
       semver: 7.7.4
       tslib: 2.8.1
@@ -5769,17 +5769,17 @@ snapshots:
       - typescript
       - verdaccio
 
-  '@nx/web@22.7.12(69c49f9e58fa7d510eb7c9f3e43c3438)':
+  '@nx/web@22.7.12(20bef5443a1a3a689b2ac603bb9fd6e0)':
     dependencies:
-      '@nx/devkit': 22.7.12(nx@22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.22(@swc/helpers@0.5.24)))
-      '@nx/js': 22.7.12(@babel/traverse@7.28.6)(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.22(@swc/helpers@0.5.24)))
+      '@nx/devkit': 22.7.12(nx@22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.30(@swc/helpers@0.5.24)))
+      '@nx/js': 22.7.12(@babel/traverse@7.28.6)(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.30(@swc/helpers@0.5.24))(nx@22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.30(@swc/helpers@0.5.24)))
       detect-port: 2.1.0
       http-server: 14.1.1
       picocolors: 1.1.1
       tslib: 2.8.1
     optionalDependencies:
-      '@nx/jest': 22.7.12(@babel/traverse@7.28.6)(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@26.6.6)(babel-plugin-macros@3.1.0)(nx@22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.22(@swc/helpers@0.5.24)))(typescript@5.6.3)
-      '@nx/vite': 22.7.12(@babel/traverse@7.28.6)(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.22(@swc/helpers@0.5.24)))(typescript@5.6.3)(vite@8.1.6(@types/node@26.6.6)(esbuild@0.27.3)(jiti@2.4.2)(yaml@2.9.0))(vitest@5.1.2)
+      '@nx/jest': 22.7.12(@babel/traverse@7.28.6)(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.30(@swc/helpers@0.5.24))(@types/node@26.6.6)(babel-plugin-macros@3.1.0)(nx@22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.30(@swc/helpers@0.5.24)))(typescript@5.6.3)
+      '@nx/vite': 22.7.12(@babel/traverse@7.28.6)(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.30(@swc/helpers@0.5.24))(nx@22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.30(@swc/helpers@0.5.24)))(typescript@5.6.3)(vite@8.1.6(@types/node@26.6.6)(esbuild@0.27.3)(jiti@2.4.2)(yaml@2.9.0))(vitest@5.1.2)
     transitivePeerDependencies:
       - '@babel/traverse'
       - '@swc-node/register'
@@ -5789,13 +5789,13 @@ snapshots:
       - supports-color
       - verdaccio
 
-  '@nx/workspace@22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.22(@swc/helpers@0.5.24))':
+  '@nx/workspace@22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.30(@swc/helpers@0.5.24))':
     dependencies:
-      '@nx/devkit': 22.7.12(nx@22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.22(@swc/helpers@0.5.24)))
+      '@nx/devkit': 22.7.12(nx@22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.30(@swc/helpers@0.5.24)))
       '@zkochan/js-yaml': 0.0.7
       chalk: 4.1.2
       enquirer: 2.3.6
-      nx: 22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.22(@swc/helpers@0.5.24))
+      nx: 22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.30(@swc/helpers@0.5.24))
       picomatch: 4.0.4
       semver: 7.7.4
       tslib: 2.8.1
@@ -6085,17 +6085,17 @@ snapshots:
       vite: 8.1.6(@types/node@26.6.6)(esbuild@0.27.3)(jiti@2.4.2)(yaml@2.9.0)
       vitefu: 1.1.3(vite@8.1.6(@types/node@26.6.6)(esbuild@0.27.3)(jiti@2.4.2)(yaml@2.9.0))
 
-  '@swc-node/core@1.15.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)':
+  '@swc-node/core@1.15.0(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)':
     dependencies:
-      '@swc/core': 1.16.22(@swc/helpers@0.5.24)
+      '@swc/core': 1.16.30(@swc/helpers@0.5.24)
       '@swc/types': 0.1.28
 
-  '@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3)':
+  '@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3)':
     dependencies:
       '@node-rs/xxhash': 1.7.8
-      '@swc-node/core': 1.15.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)
+      '@swc-node/core': 1.15.0(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)
       '@swc-node/sourcemap-support': 0.6.1
-      '@swc/core': 1.16.22(@swc/helpers@0.5.24)
+      '@swc/core': 1.16.30(@swc/helpers@0.5.24)
       colorette: 2.0.20
       debug: 4.4.3(supports-color@7.2.0)
       fast-json-stable-stringify: 2.1.0
@@ -6114,59 +6114,59 @@ snapshots:
       source-map-support: 0.5.21
       tslib: 2.8.1
 
-  '@swc/core-darwin-arm64@1.16.22':
+  '@swc/core-darwin-arm64@1.16.30':
     optional: true
 
-  '@swc/core-darwin-x64@1.16.22':
+  '@swc/core-darwin-x64@1.16.30':
     optional: true
 
-  '@swc/core-linux-arm-gnueabihf@1.16.22':
+  '@swc/core-linux-arm-gnueabihf@1.16.30':
     optional: true
 
-  '@swc/core-linux-arm64-gnu@1.16.22':
+  '@swc/core-linux-arm64-gnu@1.16.30':
     optional: true
 
-  '@swc/core-linux-arm64-musl@1.16.22':
+  '@swc/core-linux-arm64-musl@1.16.30':
     optional: true
 
-  '@swc/core-linux-ppc64-gnu@1.16.22':
+  '@swc/core-linux-ppc64-gnu@1.16.30':
     optional: true
 
-  '@swc/core-linux-s390x-gnu@1.16.22':
+  '@swc/core-linux-s390x-gnu@1.16.30':
     optional: true
 
-  '@swc/core-linux-x64-gnu@1.16.22':
+  '@swc/core-linux-x64-gnu@1.16.30':
     optional: true
 
-  '@swc/core-linux-x64-musl@1.16.22':
+  '@swc/core-linux-x64-musl@1.16.30':
     optional: true
 
-  '@swc/core-win32-arm64-msvc@1.16.22':
+  '@swc/core-win32-arm64-msvc@1.16.30':
     optional: true
 
-  '@swc/core-win32-ia32-msvc@1.16.22':
+  '@swc/core-win32-ia32-msvc@1.16.30':
     optional: true
 
-  '@swc/core-win32-x64-msvc@1.16.22':
+  '@swc/core-win32-x64-msvc@1.16.30':
     optional: true
 
-  '@swc/core@1.16.22(@swc/helpers@0.5.24)':
+  '@swc/core@1.16.30(@swc/helpers@0.5.24)':
     dependencies:
       '@swc/counter': 0.1.3
       '@swc/types': 0.1.28
     optionalDependencies:
-      '@swc/core-darwin-arm64': 1.16.22
-      '@swc/core-darwin-x64': 1.16.22
-      '@swc/core-linux-arm-gnueabihf': 1.16.22
-      '@swc/core-linux-arm64-gnu': 1.16.22
-      '@swc/core-linux-arm64-musl': 1.16.22
-      '@swc/core-linux-ppc64-gnu': 1.16.22
-      '@swc/core-linux-s390x-gnu': 1.16.22
-      '@swc/core-linux-x64-gnu': 1.16.22
-      '@swc/core-linux-x64-musl': 1.16.22
-      '@swc/core-win32-arm64-msvc': 1.16.22
-      '@swc/core-win32-ia32-msvc': 1.16.22
-      '@swc/core-win32-x64-msvc': 1.16.22
+      '@swc/core-darwin-arm64': 1.16.30
+      '@swc/core-darwin-x64': 1.16.30
+      '@swc/core-linux-arm-gnueabihf': 1.16.30
+      '@swc/core-linux-arm64-gnu': 1.16.30
+      '@swc/core-linux-arm64-musl': 1.16.30
+      '@swc/core-linux-ppc64-gnu': 1.16.30
+      '@swc/core-linux-s390x-gnu': 1.16.30
+      '@swc/core-linux-x64-gnu': 1.16.30
+      '@swc/core-linux-x64-musl': 1.16.30
+      '@swc/core-win32-arm64-msvc': 1.16.30
+      '@swc/core-win32-ia32-msvc': 1.16.30
+      '@swc/core-win32-x64-msvc': 1.16.30
       '@swc/helpers': 0.5.24
 
   '@swc/counter@0.1.3': {}
@@ -8089,7 +8089,7 @@ snapshots:
     dependencies:
       path-key: 3.1.1
 
-  nx@22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.22(@swc/helpers@0.5.24)):
+  nx@22.7.12(@swc-node/register@1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3))(@swc/core@1.16.30(@swc/helpers@0.5.24)):
     dependencies:
       '@emnapi/core': 1.4.5
       '@emnapi/runtime': 1.4.5
@@ -8216,8 +8216,8 @@ snapshots:
       '@nx/nx-linux-x64-musl': 22.7.12
       '@nx/nx-win32-arm64-msvc': 22.7.12
       '@nx/nx-win32-x64-msvc': 22.7.12
-      '@swc-node/register': 1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.22(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3)
-      '@swc/core': 1.16.22(@swc/helpers@0.5.24)
+      '@swc-node/register': 1.12.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)(typescript@5.6.3)
+      '@swc/core': 1.16.30(@swc/helpers@0.5.24)
 
   object-inspect@1.13.4: {}
 
