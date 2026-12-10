@@ -124,8 +124,8 @@ importers:
         specifier: 0.0.6
         version: 0.0.6(docx@9.5.1)
       '@m2d/math':
-        specifier: 0.0.5
-        version: 0.0.5(docx@9.5.1)(remark-math@6.0.0)
+        specifier: 2.0.2
+        version: 2.0.2(docx@9.5.1)(remark-math@6.0.0)
       '@m2d/table':
         specifier: 0.0.5
         version: 0.0.5(docx@9.5.1)
@@ -1077,10 +1077,18 @@ packages:
     peerDependencies:
       zod: ^4.0.0
 
+  '@m2d/cache@2.0.0':
+    resolution: {integrity: sha512-1GVqInAukVdADosHCgfNjS7IiSfgZjaNdqJptNSjif21EA1njP9DDP1Rgx4uXcM3ql6kN11LEEX/FsJO8sf5Ew==}
+
   '@m2d/core@1.7.1':
     resolution: {integrity: sha512-lS9z0MLE6bn1Bh0AyjSRXsXdwXSr2NUHbRcuNk+36y7naBEWXRRTSt4JfuuInbhUtEqEMNCbEI6VicOZF1nOLA==}
     peerDependencies:
       docx: ^9.3.0
+
+  '@m2d/core@2.2.0':
+    resolution: {integrity: sha512-CmHiuju79EhwpXRi5HKMuSVzpafcTVCMDQBG4vBwLga50ufjLHLfp8f8arrirlh8gpQi9tirCfZxkanY7K6w+A==}
+    peerDependencies:
+      docx: ^9.15.3
 
   '@m2d/html@1.0.2':
     resolution: {integrity: sha512-KwjrcD+WkWsBEc/4vtQuIu3L2pU+79i4pWhtOlYq4g8pE9g6XE1eloiiI+fnw8Xn1ykF/2Rqg9Afpf/tOopShw==}
@@ -1097,16 +1105,21 @@ packages:
     peerDependencies:
       docx: ^9.3.0
 
-  '@m2d/math@0.0.5':
-    resolution: {integrity: sha512-PH/Z08C1zDYCjMPePIdt3aGS8I+JmL8vWlu0u6eAFgYGv7kiMvSJmve2tHAV5BToy/E4Fr+fXmxEmw2b29zyyw==}
+  '@m2d/math@2.0.2':
+    resolution: {integrity: sha512-8L1mnfKNTjxFklnDk0xTYnWXWoyAaJGwcAeaAXRM/o6TmUz/3abF27Sucl3/dODPbxcQMzD32fAdJaQRNcVI2A==}
     peerDependencies:
-      docx: ^9.3.0
+      docx: ^9.15.3
       remark-math: ^6.0.0
 
   '@m2d/mdast@0.2.4':
     resolution: {integrity: sha512-OksRST8MeVMzYxeFC5Ls/FS1sw9w/4cwsvagTQcFeMsmZ1IQt4gp+2uVGfbDjX0jIsDvlhQWZRZdqZp0C/9qSw==}
     peerDependencies:
       docx: ^9.3.0
+
+  '@m2d/mdast@2.0.0':
+    resolution: {integrity: sha512-Zzw/wUJdamaaq4hES+GUoXItCujpP8XdsXps0CPmFe1zz9VrORy6ze93uTY39qPP0jbnyC+PwDJrYTD0YCa8+A==}
+    peerDependencies:
+      docx: ^9.15.3
 
   '@m2d/table@0.0.5':
     resolution: {integrity: sha512-exKjrHsibhJmjDASjnBMYETBfudo4Swnty6ZQdw9XbduS0W/eqpr6vk/BgErhMDy6O1qKM2FHpAA4wCvx6s4lQ==}
@@ -4325,6 +4338,9 @@ packages:
     resolution: {integrity: sha512-OyzrcFLL/nb6fMGHbiRDuPup9ljBycsdCypwuyg5AAHvyWzGfChJpCXMG88AGTIMFhGZ9RccFN1e6lhg3hkwKg==}
     engines: {node: '>=4.0'}
 
+  xxhash-wasm@1.1.0:
+    resolution: {integrity: sha512-147y/6YNh+tlp6nd/2pWq38i9h6mz/EuQ6njIrmW8D1BS5nCqs0P6DG+m6zTGnNz5I+uhZ0SHxBs9BsPrwcKDA==}
+
   y18n@5.0.8:
     resolution: {integrity: sha512-0pfFzegeDWJHJIAmTLRP2DwHjdF5s7jo9tuztdQxAhINCdvS+3nGINqPd00AphqJR/0LhANUS6/+7SCb98YOfA==}
     engines: {node: '>=10'}
@@ -5468,9 +5484,19 @@ snapshots:
     dependencies:
       zod: 4.6.6
 
+  '@m2d/cache@2.0.0':
+    dependencies:
+      xxhash-wasm: 1.1.0
+
   '@m2d/core@1.7.1(docx@9.5.1)':
     dependencies:
       '@m2d/mdast': 0.2.4(docx@9.5.1)
+      docx: 9.5.1
+
+  '@m2d/core@2.2.0(docx@9.5.1)':
+    dependencies:
+      '@m2d/cache': 2.0.0
+      '@m2d/mdast': 2.0.0(docx@9.5.1)
       docx: 9.5.1
 
   '@m2d/html@1.0.2(docx@9.5.1)':
@@ -5488,15 +5514,20 @@ snapshots:
       '@m2d/core': 1.7.1(docx@9.5.1)
       docx: 9.5.1
 
-  '@m2d/math@0.0.5(docx@9.5.1)(remark-math@6.0.0)':
+  '@m2d/math@2.0.2(docx@9.5.1)(remark-math@6.0.0)':
     dependencies:
-      '@m2d/core': 1.7.1(docx@9.5.1)
+      '@m2d/core': 2.2.0(docx@9.5.1)
       docx: 9.5.1
       latex-math: 0.0.2
       remark-math: 6.0.0
 
   '@m2d/mdast@0.2.4(docx@9.5.1)':
     dependencies:
+      docx: 9.5.1
+
+  '@m2d/mdast@2.0.0(docx@9.5.1)':
+    dependencies:
+      '@types/mdast': 4.0.4
       docx: 9.5.1
 
   '@m2d/table@0.0.5(docx@9.5.1)':
@@ -9071,6 +9102,8 @@ snapshots:
   xml@1.0.1: {}
 
   xmlbuilder@10.1.1: {}
+
+  xxhash-wasm@1.1.0: {}
 
   y18n@5.0.8: {}
 
