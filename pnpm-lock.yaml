@@ -118,8 +118,8 @@ importers:
         specifier: 1.0.2
         version: 1.0.2(docx@9.5.1)
       '@m2d/image':
-        specifier: 1.1.0
-        version: 1.1.0(docx@9.5.1)
+        specifier: 2.1.0
+        version: 2.1.0(@xmldom/xmldom@0.8.11)(docx@9.5.1)
       '@m2d/list':
         specifier: 0.0.6
         version: 0.0.6(docx@9.5.1)
@@ -1077,20 +1077,28 @@ packages:
     peerDependencies:
       zod: ^4.0.0
 
+  '@m2d/cache@2.0.0':
+    resolution: {integrity: sha512-1GVqInAukVdADosHCgfNjS7IiSfgZjaNdqJptNSjif21EA1njP9DDP1Rgx4uXcM3ql6kN11LEEX/FsJO8sf5Ew==}
+
   '@m2d/core@1.7.1':
     resolution: {integrity: sha512-lS9z0MLE6bn1Bh0AyjSRXsXdwXSr2NUHbRcuNk+36y7naBEWXRRTSt4JfuuInbhUtEqEMNCbEI6VicOZF1nOLA==}
     peerDependencies:
       docx: ^9.3.0
+
+  '@m2d/core@2.2.0':
+    resolution: {integrity: sha512-CmHiuju79EhwpXRi5HKMuSVzpafcTVCMDQBG4vBwLga50ufjLHLfp8f8arrirlh8gpQi9tirCfZxkanY7K6w+A==}
+    peerDependencies:
+      docx: ^9.15.3
 
   '@m2d/html@1.0.2':
     resolution: {integrity: sha512-KwjrcD+WkWsBEc/4vtQuIu3L2pU+79i4pWhtOlYq4g8pE9g6XE1eloiiI+fnw8Xn1ykF/2Rqg9Afpf/tOopShw==}
     peerDependencies:
       docx: ^9.3.0
 
-  '@m2d/image@1.1.0':
-    resolution: {integrity: sha512-jXG8wLNp3t8fADzZUXo1gTK9k9q0n8tqnxB8tdxACzLIpTUSIiL0nc8kAZyoiUXmboNrXcvVWP9P4749/mH14A==}
+  '@m2d/image@2.1.0':
+    resolution: {integrity: sha512-YlxEVQx9IC22sxN5C+kCheLpuYpSLwqJf36oryZZ0vrT7LsI1dKnS9RbqHOiUO9Nt8ATo+FF6PXiQVecaCgY4w==}
     peerDependencies:
-      docx: ^9.3.0
+      docx: ^9.15.3
 
   '@m2d/list@0.0.6':
     resolution: {integrity: sha512-QbbazToUiJbXbMR73N60ZE0uxpZJkIV8C8+Bn9RXc5SPDbhHMdDBhFJsIBeGtJMApsXMKTvmLVzwvUl9lC6G0w==}
@@ -1107,6 +1115,11 @@ packages:
     resolution: {integrity: sha512-OksRST8MeVMzYxeFC5Ls/FS1sw9w/4cwsvagTQcFeMsmZ1IQt4gp+2uVGfbDjX0jIsDvlhQWZRZdqZp0C/9qSw==}
     peerDependencies:
       docx: ^9.3.0
+
+  '@m2d/mdast@2.0.0':
+    resolution: {integrity: sha512-Zzw/wUJdamaaq4hES+GUoXItCujpP8XdsXps0CPmFe1zz9VrORy6ze93uTY39qPP0jbnyC+PwDJrYTD0YCa8+A==}
+    peerDependencies:
+      docx: ^9.15.3
 
   '@m2d/table@0.0.5':
     resolution: {integrity: sha512-exKjrHsibhJmjDASjnBMYETBfudo4Swnty6ZQdw9XbduS0W/eqpr6vk/BgErhMDy6O1qKM2FHpAA4wCvx6s4lQ==}
@@ -1763,6 +1776,25 @@ packages:
     peerDependencies:
       svelte: ^5.46.4
       vite: ^8.0.0-beta.7 || ^8.0.0
+
+  '@svg-fns/io@1.0.1':
+    resolution: {integrity: sha512-QcrGrP+JO9zkmFwBaAOLstA4qMzfM+RDoQrYm6JnQX/WhB56Uj5+goC+IhzAf7d0xbW7EbhBrYarr1dvP8D6hA==}
+    peerDependencies:
+      '@xmldom/xmldom': ^0.8.11
+    peerDependenciesMeta:
+      '@xmldom/xmldom':
+        optional: true
+
+  '@svg-fns/layout@0.2.1':
+    resolution: {integrity: sha512-ktxR9UTg0XPwsZt3BZ02QivjwN/OdJje40pUFcvCD1kCnROZvI43LzNSYkZXovOU8cI0dITxcI+Sj9/a1vZLAQ==}
+
+  '@svg-fns/svg2img@0.3.0':
+    resolution: {integrity: sha512-Glq/f9atMzA0qw8YmCtQNKhfLUVDuL+P2z1zbGw2XHhDvN9/t3xQhOVvU9srA/1aR/u9xmU3C2LCCEjq1++tPA==}
+    peerDependencies:
+      sharp: ^0.34.4
+    peerDependenciesMeta:
+      sharp:
+        optional: true
 
   '@swc-node/core@1.15.0':
     resolution: {integrity: sha512-WAerrrl087WgenB92XG4Th2t0NQFfMNLYSe0sW2cEMMqM/LQmP4rozsDJl0vuzTrbewjpKQryxFXI+aYig/dBg==}
@@ -4325,6 +4357,9 @@ packages:
     resolution: {integrity: sha512-OyzrcFLL/nb6fMGHbiRDuPup9ljBycsdCypwuyg5AAHvyWzGfChJpCXMG88AGTIMFhGZ9RccFN1e6lhg3hkwKg==}
     engines: {node: '>=4.0'}
 
+  xxhash-wasm@1.1.0:
+    resolution: {integrity: sha512-147y/6YNh+tlp6nd/2pWq38i9h6mz/EuQ6njIrmW8D1BS5nCqs0P6DG+m6zTGnNz5I+uhZ0SHxBs9BsPrwcKDA==}
+
   y18n@5.0.8:
     resolution: {integrity: sha512-0pfFzegeDWJHJIAmTLRP2DwHjdF5s7jo9tuztdQxAhINCdvS+3nGINqPd00AphqJR/0LhANUS6/+7SCb98YOfA==}
     engines: {node: '>=10'}
@@ -5468,9 +5503,19 @@ snapshots:
     dependencies:
       zod: 4.6.6
 
+  '@m2d/cache@2.0.0':
+    dependencies:
+      xxhash-wasm: 1.1.0
+
   '@m2d/core@1.7.1(docx@9.5.1)':
     dependencies:
       '@m2d/mdast': 0.2.4(docx@9.5.1)
+      docx: 9.5.1
+
+  '@m2d/core@2.2.0(docx@9.5.1)':
+    dependencies:
+      '@m2d/cache': 2.0.0
+      '@m2d/mdast': 2.0.0(docx@9.5.1)
       docx: 9.5.1
 
   '@m2d/html@1.0.2(docx@9.5.1)':
@@ -5478,10 +5523,17 @@ snapshots:
       '@m2d/core': 1.7.1(docx@9.5.1)
       docx: 9.5.1
 
-  '@m2d/image@1.1.0(docx@9.5.1)':
+  '@m2d/image@2.1.0(@xmldom/xmldom@0.8.11)(docx@9.5.1)':
     dependencies:
-      '@m2d/core': 1.7.1(docx@9.5.1)
+      '@m2d/cache': 2.0.0
+      '@m2d/core': 2.2.0(docx@9.5.1)
+      '@svg-fns/io': 1.0.1(@xmldom/xmldom@0.8.11)
+      '@svg-fns/layout': 0.2.1
+      '@svg-fns/svg2img': 0.3.0
       docx: 9.5.1
+    transitivePeerDependencies:
+      - '@xmldom/xmldom'
+      - sharp
 
   '@m2d/list@0.0.6(docx@9.5.1)':
     dependencies:
@@ -5497,6 +5549,11 @@ snapshots:
 
   '@m2d/mdast@0.2.4(docx@9.5.1)':
     dependencies:
+      docx: 9.5.1
+
+  '@m2d/mdast@2.0.0(docx@9.5.1)':
+    dependencies:
+      '@types/mdast': 4.0.4
       docx: 9.5.1
 
   '@m2d/table@0.0.5(docx@9.5.1)':
@@ -6084,6 +6141,14 @@ snapshots:
       svelte: 5.55.7
       vite: 8.1.6(@types/node@26.6.6)(esbuild@0.27.3)(jiti@2.4.2)(yaml@2.9.0)
       vitefu: 1.1.3(vite@8.1.6(@types/node@26.6.6)(esbuild@0.27.3)(jiti@2.4.2)(yaml@2.9.0))
+
+  '@svg-fns/io@1.0.1(@xmldom/xmldom@0.8.11)':
+    optionalDependencies:
+      '@xmldom/xmldom': 0.8.11
+
+  '@svg-fns/layout@0.2.1': {}
+
+  '@svg-fns/svg2img@0.3.0': {}
 
   '@swc-node/core@1.15.0(@swc/core@1.16.30(@swc/helpers@0.5.24))(@swc/types@0.1.28)':
     dependencies:
@@ -9071,6 +9136,8 @@ snapshots:
   xml@1.0.1: {}
 
   xmlbuilder@10.1.1: {}
+
+  xxhash-wasm@1.1.0: {}
 
   y18n@5.0.8: {}
 
