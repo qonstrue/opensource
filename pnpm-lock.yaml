@@ -115,8 +115,8 @@ importers:
   packages/ts-doc-convert:
     dependencies:
       '@m2d/html':
-        specifier: 1.0.2
-        version: 1.0.2(docx@9.5.1)
+        specifier: 2.1.0
+        version: 2.1.0(@m2d/core@1.7.1(docx@9.5.1))(docx@9.5.1)
       '@m2d/image':
         specifier: 1.1.0
         version: 1.1.0(docx@9.5.1)
@@ -1082,10 +1082,11 @@ packages:
     peerDependencies:
       docx: ^9.3.0
 
-  '@m2d/html@1.0.2':
-    resolution: {integrity: sha512-KwjrcD+WkWsBEc/4vtQuIu3L2pU+79i4pWhtOlYq4g8pE9g6XE1eloiiI+fnw8Xn1ykF/2Rqg9Afpf/tOopShw==}
+  '@m2d/html@2.1.0':
+    resolution: {integrity: sha512-PzkqODu0300y1GOvz+rZR494xiWjxVnNk2ewQNLHcOhkopBtOEa/Rj1ibdzLEOvusuW3LkTUsXam042CZ5RX7g==}
     peerDependencies:
-      docx: ^9.3.0
+      '@m2d/core': ^2.7.1
+      docx: ^9.15.3
 
   '@m2d/image@1.1.0':
     resolution: {integrity: sha512-jXG8wLNp3t8fADzZUXo1gTK9k9q0n8tqnxB8tdxACzLIpTUSIiL0nc8kAZyoiUXmboNrXcvVWP9P4749/mH14A==}
@@ -5479,7 +5480,7 @@ snapshots:
       '@m2d/mdast': 0.2.4(docx@9.5.1)
       docx: 9.5.1
 
-  '@m2d/html@1.0.2(docx@9.5.1)':
+  '@m2d/html@2.1.0(@m2d/core@1.7.1(docx@9.5.1))(docx@9.5.1)':
     dependencies:
       '@m2d/core': 1.7.1(docx@9.5.1)
       docx: 9.5.1
