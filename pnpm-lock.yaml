@@ -124,8 +124,8 @@ importers:
         specifier: 0.0.6
         version: 0.0.6(docx@9.5.1)
       '@m2d/math':
-        specifier: 0.0.5
-        version: 0.0.5(docx@9.5.1)(remark-math@6.0.0)
+        specifier: 2.1.0
+        version: 2.1.0(@m2d/core@1.7.1(docx@9.5.1))(docx@9.5.1)(remark-math@6.0.0)
       '@m2d/table':
         specifier: 0.0.5
         version: 0.0.5(docx@9.5.1)
@@ -1097,10 +1097,11 @@ packages:
     peerDependencies:
       docx: ^9.3.0
 
-  '@m2d/math@0.0.5':
-    resolution: {integrity: sha512-PH/Z08C1zDYCjMPePIdt3aGS8I+JmL8vWlu0u6eAFgYGv7kiMvSJmve2tHAV5BToy/E4Fr+fXmxEmw2b29zyyw==}
+  '@m2d/math@2.1.0':
+    resolution: {integrity: sha512-KnjIbiFHpC2Vo+H9VSI88SlWRCNr9nsDv33EF9fZ0d7bVepPvyOqXLE83DlSAedwMpgvIpe8JFlmHR1bzJXIfA==}
     peerDependencies:
-      docx: ^9.3.0
+      '@m2d/core': ^2.7.1
+      docx: ^9.15.3
       remark-math: ^6.0.0
 
   '@m2d/mdast@0.2.4':
@@ -5494,7 +5495,7 @@ snapshots:
       '@m2d/core': 1.7.1(docx@9.5.1)
       docx: 9.5.1
 
-  '@m2d/math@0.0.5(docx@9.5.1)(remark-math@6.0.0)':
+  '@m2d/math@2.1.0(@m2d/core@1.7.1(docx@9.5.1))(docx@9.5.1)(remark-math@6.0.0)':
     dependencies:
       '@m2d/core': 1.7.1(docx@9.5.1)
       docx: 9.5.1
