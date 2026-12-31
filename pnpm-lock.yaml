@@ -127,8 +127,8 @@ importers:
         specifier: 0.0.5
         version: 0.0.5(docx@9.5.1)(remark-math@6.0.0)
       '@m2d/table':
-        specifier: 0.0.5
-        version: 0.0.5(docx@9.5.1)
+        specifier: 2.1.0
+        version: 2.1.0(@m2d/core@1.7.1(docx@9.5.1))(docx@9.5.1)
       effect:
         specifier: 2.2.3
         version: 2.2.3
@@ -1108,10 +1108,11 @@ packages:
     peerDependencies:
       docx: ^9.3.0
 
-  '@m2d/table@0.0.5':
-    resolution: {integrity: sha512-exKjrHsibhJmjDASjnBMYETBfudo4Swnty6ZQdw9XbduS0W/eqpr6vk/BgErhMDy6O1qKM2FHpAA4wCvx6s4lQ==}
+  '@m2d/table@2.1.0':
+    resolution: {integrity: sha512-WHPy+rFOGz8zhbuJEfw1jb03pSyOoxsCHCVfpM2bJuHpFp/+2fzIUXYlN8+GFULvyqERG0lyioEutLWFqshNdA==}
     peerDependencies:
-      docx: ^9.3.0
+      '@m2d/core': ^2.7.1
+      docx: ^9.15.3
 
   '@microsoft/api-extractor-model@7.32.2':
     resolution: {integrity: sha512-Ussc25rAalc+4JJs9HNQE7TuO9y6jpYQX9nWD1DhqUzYPBr3Lr7O9intf+ZY8kD5HnIqeIRJX7ccCT0QyBy2Ww==}
@@ -5505,7 +5506,7 @@ snapshots:
     dependencies:
       docx: 9.5.1
 
-  '@m2d/table@0.0.5(docx@9.5.1)':
+  '@m2d/table@2.1.0(@m2d/core@1.7.1(docx@9.5.1))(docx@9.5.1)':
     dependencies:
       '@m2d/core': 1.7.1(docx@9.5.1)
       docx: 9.5.1
